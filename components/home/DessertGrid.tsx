@@ -43,7 +43,7 @@ export default function DessertGrid({ category = "همه" }: DessertGridProps) {
             </p>
 
             <p className="mt-2 text-sm text-[#8a526d]">
-              به‌زودی دسرهای بیشتری به نگار شیرین اضافه می‌شوند.
+              به‌زودی دسرهای بیشتری به شیرین نگار اضافه می‌شوند.
             </p>
           </div>
         )}

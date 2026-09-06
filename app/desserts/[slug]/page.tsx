@@ -37,7 +37,7 @@ export async function generateMetadata({
     title: dessert.title,
     description: dessert.description,
     openGraph: {
-      title: `${dessert.title} | نگار شیرین`,
+      title: `${dessert.title} | شیرین نگار`,
       description: dessert.description,
       images: [
         {
