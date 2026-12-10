@@ -18,7 +18,7 @@ export default function Footer() {
               </span>
 
               <div>
-                <h2 className="text-xl font-bold">شیرین نگار </h2>
+                <h2 className="text-xl font-bold">شیرین نگار</h2>
                 <p className="mt-0.5 text-sm text-pink-100">
                   دنیای شیرین دسرها
                 </p>
@@ -48,7 +48,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <h3 className="text-base font-bold">شیرین نگار </h3>
+            <h3 className="text-base font-bold">درباره شیرین نگار</h3>
 
             <p className="mt-4 text-sm leading-7 text-pink-100">
               جایی برای پیدا کردن ایده‌های خوشمزه و یاد گرفتن طرز تهیه دسرهای
@@ -61,9 +61,16 @@ export default function Footer() {
           <p className="text-xs text-pink-100 sm:text-sm">
             ساخته شده با عشق برای عاشقان شیرینی و دسر ♥
           </p>
-          <p className="text-xs text-pink-100 sm:text-sm">
-            ❤️Made With S for N❤️
+
+          <p className="mt-3 text-sm font-bold text-white">
+            طراحی و توسعه: سینا آقاجانی
           </p>
+
+          <p className="mt-2 text-xs text-pink-100 sm:text-sm">
+            © {new Date().getFullYear()} Sina Aghajani. All Rights Reserved.
+          </p>
+
+          <p className="mt-2 text-xs text-pink-100">❤️ Made With S for N ❤️</p>
         </div>
       </div>
     </footer>

@@ -4,7 +4,7 @@ import "@fontsource/vazirmatn/600.css";
 import "@fontsource/vazirmatn/700.css";
 import type { Metadata } from "next";
 import "./globals.css";
-import BackgroundMusic from "@/components/layout/BackgroundMusic";
+import AppSplash from "@/components/layout/AppSplash";
 
 export const metadata: Metadata = {
   title: {
@@ -46,8 +46,8 @@ export default function RootLayout({
   return (
     <html lang="fa" dir="rtl">
       <body>
-        <BackgroundMusic />
         {children}
+        <AppSplash />
       </body>
     </html>
   );

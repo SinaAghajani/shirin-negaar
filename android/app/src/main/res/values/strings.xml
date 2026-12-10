@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">شیرین‌نگار</string>
+    <string name="title_activity_main">شیرین‌نگار</string>
+    <string name="package_name">ir.sinaaghajani.shirinnegar</string>
+    <string name="custom_url_scheme">ir.sinaaghajani.shirinnegar</string>
+</resources>
