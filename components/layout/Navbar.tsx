@@ -1,5 +1,4 @@
 import Link from "next/link";
-import BackgroundMusic from "@/components/layout/BackgroundMusic";
 
 const navigation = [
   { href: "/", label: "خانه" },
@@ -25,8 +24,6 @@ export default function Navbar() {
               شیرین نگار
             </span>
           </Link>
-
-          <BackgroundMusic />
         </div>
 
         <div className="hidden items-center gap-1 md:flex">

@@ -1,6 +1,9 @@
-export type DessertDifficulty = "آسان" | "متوسط" | "سخت";
+export type Ingredient = {
+    name: string;
+    amount: string;
+};
 
-export interface Dessert {
+export type Dessert = {
     id: string;
     slug: string;
     title: string;
@@ -10,7 +13,7 @@ export interface Dessert {
     prepTime: number;
     cookTime: number;
     servings: number;
-    difficulty: DessertDifficulty;
-    ingredients: string[];
+    difficulty: "آسان" | "متوسط" | "سخت";
+    ingredients: Ingredient[];
     instructions: string[];
-}
+};

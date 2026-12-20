@@ -35,7 +35,9 @@ export default function DessertCard({ dessert }: DessertCardProps) {
             </span>
 
             <span
-              className={`rounded-full border px-3 py-1.5 text-xs font-medium shadow-sm backdrop-blur-md ${difficultyStyles[dessert.difficulty]}`}
+              className={`rounded-full border px-3 py-1.5 text-xs font-medium shadow-sm backdrop-blur-md ${
+                difficultyStyles[dessert.difficulty]
+              }`}
             >
               {dessert.difficulty}
             </span>
@@ -60,7 +62,7 @@ export default function DessertCard({ dessert }: DessertCardProps) {
             <span>{dessert.servings} نفر</span>
 
             <span className="font-semibold text-[#d4146e] transition-transform duration-300 group-hover:-translate-x-1">
-              مشاهده دستور ←
+              مشاهده دستور
             </span>
           </div>
         </div>

@@ -27,7 +27,7 @@ export default function DessertHeader({ dessert }: DessertHeaderProps) {
               href="/"
               className="mb-6 w-fit text-sm font-medium text-[#d4146e] transition-colors hover:text-[#a80f56]"
             >
-              ← بازگشت به دسرها
+              بازگشت به دسرها
             </Link>
 
             <span className="w-fit rounded-full bg-white/70 px-4 py-2 text-xs font-semibold text-[#d4146e] shadow-sm backdrop-blur-sm">
